@@ -20,6 +20,7 @@ from urllib.request import urlopen
 REPO = Path(__file__).resolve().parent.parent
 RELEASE = Path(__file__).with_name("release.json")
 HELPER = "bootcamp/"                                       # always replaced: a fix to the helper must reach everyone
+BUILT_ONCE = ".devcontainer/"                              # a Codespace is built from this once; changing it later only nags
 YOURS = (".env", ".cache/", ".venv/", ".git/", "outputs/")   # never touched
 
 
@@ -71,7 +72,7 @@ def update(source: str | None = None, folder: Path = REPO, say=print, install=Tr
         data, target = archive.read(name), Path(folder) / path
         if target.exists():
             mine, new = fingerprint(target.read_bytes()), fingerprint(data)
-            if mine == new:
+            if mine == new or path.startswith(BUILT_ONCE):
                 continue
             if not path.startswith(HELPER):
                 if new == released.get(path):
@@ -91,7 +92,7 @@ def update(source: str | None = None, folder: Path = REPO, say=print, install=Tr
     if projects:
         say(f"New: Project{'s' if len(projects) > 1 else ''} {_span(projects)}")
     if added or replaced:
-        say(f"{len(added)} files added, {len(replaced)} brought up to date.")
+        say(f"{len(added)} file{'' if len(added) == 1 else 's'} added, {len(replaced)} brought up to date.")
     else:
         say("You already have everything that has been released.")
     if kept:
