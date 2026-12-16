@@ -57,6 +57,7 @@ Your settings are saved in a file named `.env` at the top of the course folder. 
 | `No module named 'bootcamp'` in a notebook | The notebook is using the wrong Python. Click the kernel name at the top right of the notebook and choose **Python 3.12** (`/usr/local/bin/python`) in a Codespace, or **.venv** on your own computer |
 | `No module named bootcamp` in the terminal, on your own computer | The terminal is not using the course's environment. Run `python3 install.py` (Windows: `py install.py`) |
 | The Codespace says it has stopped | Click **Restart codespace**. Nothing is lost |
+| A notebook or the README shows as a blank area, or you see `Error loading webview` | Your browser is blocking part of the editor. Open the Codespace in Chrome or Edge, in a normal window rather than a private or incognito one |
 
 ## The sessions
 
