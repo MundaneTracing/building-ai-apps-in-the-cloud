@@ -19,8 +19,8 @@ You can run the course in your browser or on your own computer. Use the browser 
    python -m bootcamp
    ```
 
-   It asks for your settings. Paste the line your instructor sent you and press Enter.
-3. **Start.** The check ends with `All good`. In the list of files on the left, open `sessions`, then `01`, then `lesson.ipynb`. Click the first gray code cell and press **Shift + Enter**. The first time, it asks you to select a kernel: choose **Python Environments**, then **Python 3.12**, the line that ends in `/usr/local/bin/python`. In later notebooks it offers **Python 3.12** straight away.
+   It asks for your settings. Paste the line your instructor sent you and press Enter. Nothing appears while you paste: that keeps the key off your screen. If the browser asks whether the page may see your clipboard, choose **Allow**.
+3. **Start.** The check ends with `All good`. In the list of files on the left, open `sessions`, then `01`, then `lesson.ipynb`. Click the first gray code cell and press **Shift + Enter**. If it asks you to select a kernel, choose **Python Environments**, then **Python 3.12**.
 
 To come back another day, go to [github.com/codespaces](https://github.com/codespaces) and open the same Codespace. Your work is still there.
 
