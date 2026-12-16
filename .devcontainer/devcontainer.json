@@ -1,0 +1,22 @@
+{
+  "name": "AI Apps Bootcamp",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "updateContentCommand": "pip install -r requirements.txt && pip install -e .",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ],
+      "settings": {
+        "jupyter.notebookFileRoot": "${fileDirname}",
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
+      }
+    },
+    "codespaces": {
+      "openFiles": [
+        "README.md"
+      ]
+    }
+  }
+}

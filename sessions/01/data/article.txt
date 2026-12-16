@@ -1,0 +1,36 @@
+What a year of customer messages taught us
+Larkfield Home staff newsletter
+
+Twelve months ago the support team at Larkfield Home answered customer messages the way most retailers do: in the order they arrived. A question about store opening hours waited in the same queue as a report of a sofa delivered with a broken leg. Both customers got an answer within two days. Only one of them was happy about it.
+
+This year we changed how the queue works, and the results are worth sharing with everyone who talks to customers, whether in a store, in a van or on the phone.
+
+Where we started
+
+In the first quarter the team received just over 41,000 messages through email, the website form and chat. A sample of 2,000 was read by hand and sorted into groups. Delivery problems made up the largest group at 34 percent. Questions about orders that had not yet shipped came second at 22 percent. Product faults were 15 percent, returns and refunds 14 percent, and the remaining 15 percent covered everything from loyalty points to compliments for individual staff.
+
+The hand count also showed something the weekly totals had been hiding. One message in nine described a problem that got worse with every hour of delay: a missed delivery slot for a customer who had taken a day off work, a mattress left in a shared hallway, a fridge that arrived on the day a family moved in and did not cool. Those messages were waiting an average of 31 hours for a first reply, the same as everything else.
+
+What we changed
+
+From April, every incoming message has been read first by a language model. It does three small jobs. It names the topic, it judges whether waiting will make the problem worse, and it writes a one-line summary so the person who picks the message up knows what it is about before opening it. The model does not reply to customers and it does not decide refunds. A person does both.
+
+Urgent messages now go to a separate queue that is staffed first each morning. Everything else is grouped by topic, so the colleague who knows the delivery schedule answers delivery questions and the colleague who knows the returns policy answers returns.
+
+We checked the model's work before trusting it. For six weeks, two team leaders sorted 300 messages a week by hand without seeing the model's answer. The model agreed with them on topic 93 percent of the time and on urgency 88 percent of the time. Most disagreements on urgency were cases the model marked urgent and the leaders did not, which is the safer way to be wrong.
+
+What happened next
+
+By September the average wait for a first reply to an urgent message had fallen from 31 hours to 4. The wait for everything else rose slightly, from 31 hours to 33, because urgent work is done first. Customers noticed the first change more than the second: the share of customers who rated their support experience four or five stars went from 71 percent to 84 percent.
+
+Two results surprised us. The first was how much the one-line summaries helped. Staff told us they saved more time from knowing what a message was about than from the sorting itself. The second was what the topic counts revealed once they were reliable. Delivery complaints were not spread evenly. Almost half of them came from three postcodes served by a single depot, where the afternoon van was regularly overloaded. Adding a second afternoon run at that depot in August cut delivery complaints from those postcodes by 60 percent.
+
+What it cost
+
+The model reads about 3,500 messages a week. The bill for that reading is smaller than the weekly coffee order for the support floor. The larger cost was time: six weeks of checking by hand, and several afternoons spent agreeing what "urgent" means, which turned out to be the most useful conversation the team had all year.
+
+What we would tell another team
+
+Start by reading a sample yourself. Decide what the labels mean before asking a model to apply them. Keep a person in charge of every reply. And measure the thing customers feel, which for us was the wait when something had gone wrong, instead of the thing that is easiest to count.
+
+Next year the same approach goes to the stores. Messages left with store staff will be logged and sorted the same way, so a problem reported at a counter is seen as quickly as one sent by email.

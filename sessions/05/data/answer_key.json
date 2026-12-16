@@ -1,0 +1,178 @@
+{
+ "invoice_01_clean.jpg": {
+  "type": "invoice",
+  "vendor": "Hartley & Finch Furniture",
+  "customer": "Larkfield Home Ltd",
+  "document_number": "INV-88418",
+  "document_date": "2026-07-01",
+  "total": 5114.4,
+  "look": "clean"
+ },
+ "invoice_02_clean.jpg": {
+  "type": "invoice",
+  "vendor": "Calder Textiles",
+  "customer": "Larkfield Home Ltd",
+  "document_number": "INV-49712",
+  "document_date": "2026-01-09",
+  "total": 1255.08,
+  "look": "clean"
+ },
+ "invoice_03_clean.jpg": {
+  "type": "invoice",
+  "vendor": "Calder Textiles",
+  "customer": "Larkfield Home Ltd",
+  "document_number": "INV-85423",
+  "document_date": "2026-05-20",
+  "total": 3737.88,
+  "deposit_paid": 1121.36,
+  "balance_due": 2616.52,
+  "look": "clean"
+ },
+ "invoice_04_scan.jpg": {
+  "type": "invoice",
+  "vendor": "Calder Textiles",
+  "customer": "Larkfield Home Ltd",
+  "document_number": "INV-39715",
+  "document_date": "2026-01-29",
+  "total": 1853.86,
+  "look": "scan"
+ },
+ "invoice_05_scan.jpg": {
+  "type": "invoice",
+  "vendor": "Northway Logistics Ltd",
+  "customer": "Larkfield Home Ltd",
+  "document_number": "INV-95584",
+  "document_date": "2026-06-13",
+  "total": 4465.69,
+  "look": "scan"
+ },
+ "invoice_06_scan.jpg": {
+  "type": "invoice",
+  "vendor": "Calder Textiles",
+  "customer": "Larkfield Home Ltd",
+  "document_number": "INV-87452",
+  "document_date": "2026-07-18",
+  "total": 6897.4,
+  "deposit_paid": 1724.35,
+  "balance_due": 5173.05,
+  "look": "scan"
+ },
+ "invoice_07_scan.jpg": {
+  "type": "invoice",
+  "vendor": "Calder Textiles",
+  "customer": "Larkfield Home Ltd",
+  "document_number": "INV-57698",
+  "document_date": "2026-02-11",
+  "total": 8194.6,
+  "look": "scan"
+ },
+ "invoice_08_photo.jpg": {
+  "type": "invoice",
+  "vendor": "Calder Textiles",
+  "customer": "Larkfield Home Ltd",
+  "document_number": "INV-59988",
+  "document_date": "2026-04-13",
+  "total": 2877.9,
+  "look": "photo"
+ },
+ "invoice_09_photo.jpg": {
+  "type": "invoice",
+  "vendor": "Ostrava Lighting GmbH",
+  "customer": "Larkfield Home Ltd",
+  "document_number": "INV-65431",
+  "document_date": "2026-06-12",
+  "total": 3064.8,
+  "deposit_paid": 766.2,
+  "balance_due": 2298.6,
+  "look": "photo"
+ },
+ "invoice_10_photo.jpg": {
+  "type": "invoice",
+  "vendor": "Northway Logistics Ltd",
+  "customer": "Larkfield Home Ltd",
+  "document_number": "INV-94723",
+  "document_date": "2026-02-12",
+  "total": 1097.39,
+  "look": "photo"
+ },
+ "receipt_11_clean.jpg": {
+  "type": "receipt",
+  "vendor": "Larkfield Home Old Mill",
+  "document_number": "R240163",
+  "document_date": "2026-03-01",
+  "total": 77.0,
+  "look": "clean"
+ },
+ "receipt_12_clean.jpg": {
+  "type": "receipt",
+  "vendor": "Larkfield Home Riverside",
+  "document_number": "R619909",
+  "document_date": "2026-03-04",
+  "total": 200.49,
+  "look": "clean"
+ },
+ "receipt_13_photo.jpg": {
+  "type": "receipt",
+  "vendor": "Larkfield Home Riverside",
+  "document_number": "R786889",
+  "document_date": "2026-02-24",
+  "total": 263.75,
+  "look": "photo"
+ },
+ "receipt_14_photo.jpg": {
+  "type": "receipt",
+  "vendor": "Larkfield Home Old Mill",
+  "document_number": "R236696",
+  "document_date": "2026-04-22",
+  "total": 267.99,
+  "look": "photo"
+ },
+ "receipt_15_photo.jpg": {
+  "type": "receipt",
+  "vendor": "Larkfield Home Riverside",
+  "document_number": "R732621",
+  "document_date": "2026-03-11",
+  "total": 276.74,
+  "look": "photo"
+ },
+ "receipt_16_photo.jpg": {
+  "type": "receipt",
+  "vendor": "Larkfield Home Riverside",
+  "document_number": "R751442",
+  "document_date": "2026-02-16",
+  "total": 190.99,
+  "look": "photo"
+ },
+ "receipt_17_photo.jpg": {
+  "type": "receipt",
+  "vendor": "Larkfield Home Northgate",
+  "document_number": "R879852",
+  "document_date": "2026-07-27",
+  "total": 292.0,
+  "look": "photo"
+ },
+ "receipt_18_scan.jpg": {
+  "type": "receipt",
+  "vendor": "Larkfield Home Old Mill",
+  "document_number": "R806356",
+  "document_date": "2026-04-26",
+  "total": 66.5,
+  "look": "scan"
+ },
+ "receipt_19_scan.jpg": {
+  "type": "receipt",
+  "vendor": "Larkfield Home Central",
+  "document_number": "R814069",
+  "document_date": "2026-08-01",
+  "total": 335.25,
+  "look": "scan"
+ },
+ "receipt_20_scan.jpg": {
+  "type": "receipt",
+  "vendor": "Larkfield Home Riverside",
+  "document_number": "R256561",
+  "document_date": "2026-03-05",
+  "total": 133.5,
+  "look": "scan"
+ }
+}

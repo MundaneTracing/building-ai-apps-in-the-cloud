@@ -1,0 +1,13 @@
+# Building AI Applications in the Cloud: one install for the whole course.
+# The dev container runs:  pip install -r requirements.txt && pip install -e .
+openai>=1.99
+python-dotenv>=1.0
+requests>=2.31
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+streamlit>=1.40
+pypdf>=4.0
+ipykernel>=6.29
+nbclient>=0.10
+nbformat>=5.10

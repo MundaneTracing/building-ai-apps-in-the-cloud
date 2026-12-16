@@ -1,0 +1,94 @@
+# Building AI Applications in the Cloud
+
+Course materials for the ten-week bootcamp, built on Microsoft Azure. This repository holds the sessions and projects released so far.
+
+## Setup
+
+You can run the course in your browser or on your own computer. Use the browser unless you have a reason not to: nothing is installed on your machine, and everyone in the class sees the same thing.
+
+### In your browser, with GitHub Codespaces
+
+1. **Open the project.**
+   1. Sign in to [GitHub](https://github.com). A free account is enough.
+   2. At the top right of this page, click **Fork**, then **Create fork**. That makes your own copy of the course.
+   3. On your copy, click the green **Code** button, then the **Codespaces** tab, then **Create codespace on main**.
+   4. Wait a few minutes while it installs everything. This happens once. If it asks whether you trust the authors of the files in this folder, click **Trust Folder & Continue**. You now have the whole course in a browser tab.
+2. **Add your settings.** Click in the terminal at the bottom of the window, type this and press Enter:
+
+   ```
+   python -m bootcamp
+   ```
+
+   It asks for your settings. Paste the line your instructor sent you and press Enter.
+3. **Start.** The check ends with `All good`. In the list of files on the left, open `sessions/01/lesson.ipynb` and run the first cell.
+
+To come back another day, go to [github.com/codespaces](https://github.com/codespaces) and open the same Codespace. Your work is still there.
+
+### On your own computer
+
+1. **Install two programs.** [Python](https://www.python.org/downloads/) 3.10 or newer: on Windows, tick **Add python.exe to PATH** on the installer's first screen. And [Visual Studio Code](https://code.visualstudio.com): in its Extensions view, install **Python** and **Jupyter**.
+2. **Get the course.** On this page click the green **Code** button, then **Download ZIP**. Unzip it into a folder that does not sync to the cloud: your home folder is fine, and OneDrive, Google Drive and iCloud folders are not. In VS Code choose **File → Open Folder** and pick the unzipped folder.
+3. **Install and check.** In VS Code choose **Terminal → New Terminal**, type the line for your system and press Enter:
+
+   ```
+   python3 install.py        Mac or Linux
+   py install.py             Windows
+   ```
+
+   It installs the course's packages into this folder only, asks for the settings line from your instructor, and checks your connection.
+4. **Start.** When it ends with `All good`, open `sessions/01/lesson.ipynb` and run the first cell. When it asks you to select a kernel, choose **Python Environments**, then **.venv**.
+
+### The three commands
+
+| Command | What it does |
+|---|---|
+| `python -m bootcamp` | Checks your connection and says what to fix |
+| `python -m bootcamp setup` | Saves new settings: paste the line and press Enter |
+| `python -m bootcamp update` | Gets the sessions released since you last looked. Your own work is never replaced |
+
+Your settings are saved in a file named `.env` at the top of the course folder. It stays on your machine and is never uploaded.
+
+### If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| `Missing settings` | Run `python -m bootcamp setup` and paste the settings line again |
+| `Azure rejected the key (error 401)` | The line was cut short when it was copied. Copy the whole line and run `python -m bootcamp setup` again |
+| `No module named bootcamp`, on your own computer | The terminal is not using the course's environment. Run `python3 install.py` (Windows: `py install.py`) |
+| The Codespace says it has stopped | Click **Restart codespace**. Nothing is lost |
+
+## The sessions
+
+| Session | You build |
+|---|---|
+| 1 | A summarizer that turns any long text into three bullet points, with a cost for every call |
+| 2 | A function that triages fifty complaints, scored against their labels |
+| 3 | `triage.py`: a script that survives bad answers and reports accuracy and cost |
+| 4 | Your own Azure resource, and one task done by three different services |
+| 5 | Three ways to read a document, compared on twenty invoices and receipts |
+
+Each session folder holds:
+
+| File | What it is |
+|---|---|
+| `deck.pptx` | The concept deck: the key ideas the notebook uses, in the order it uses them |
+| `lesson.ipynb` | The notebook: runs top to bottom and ends with something that works |
+| `data/` | The data the notebook reads. Session data is invented |
+| `README.md` | One page: what you build, the key concepts, what you need |
+
+Sessions 6 to 20 and Projects 1 to 3 arrive later in the course. When your instructor says they are out, run `python -m bootcamp update` in the terminal. It adds them and leaves your own work as it is.
+
+## Requests per minute
+
+A new model deployment allows about ten requests a minute. Every notebook is written to stay near that: it sends ten items in one request and keeps answers it has already paid for. When you do reach the limit, the helper tells you it is waiting and then carries on.
+
+Sessions 3, 5, 6, 7 and 8 each include one larger run, of twelve to fifty requests. The run happens the first time the notebook needs it, takes a few minutes, and saves its results in the session's `data` folder. After that the notebook reads the saved file.
+
+## Layout
+
+```
+.devcontainer/    the Codespace definition
+bootcamp/         the shared helper: from bootcamp import ask
+sessions/01 … 05  one folder per session
+data/             the 2,000 invented complaints
+```

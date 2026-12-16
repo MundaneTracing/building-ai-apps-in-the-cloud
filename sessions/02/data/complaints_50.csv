@@ -1,0 +1,51 @@
+id,text,category,urgency
+C0886,What time does the Harbour Point store open on Sundays? Regards,other,normal
+C0726,Still waiting for the air fryer. The email said it would be here 9 days ago. I have taken two days off work for this already and cannot take another. Your chat bot was no help.,delivery,urgent
+C1041,The fridge freezer is leaking water from underneath. It is only 7 weeks old. All our food is defrosting and I have insulin that must stay cold. Thank you.,product_fault,urgent
+C0717,"To whom it may concern, Delivery arrived but the microwave is broken. The glass was in pieces inside the box. The confirmation email is attached. Please get back to me.",delivery,normal
+C1263,The amount taken was £45.50 more than the price shown at checkout. I called yesterday and was on hold for 40 minutes.,other,normal
+C0266,"Hi there, What time does the Riverside store open on Sundays?",other,normal
+C1486,The bed frame came without the screws and fittings. I cannot build it. I ordered it on the website. Thanks.,product_fault,normal
+C0245,"Hello team, The sofa arrived today with a deep dent in the side. The box was crushed. The postcode is LK4 2JD. This is not the first time. By the way, my loyalty points did not show either, but that can wait. You can reach me on 07700 900123. Can someone look into this?",delivery,normal
+C1470,"Hello team, I would like to swap the chest of drawers for a different colour. Is that possible?",returns_refunds,normal
+C0317,"Hello team, The points voucher you emailed says it is invalid. I look forward to hearing from you.",other,normal
+C1227,"Hello team, I was promised delivery of my cutlery set last week. Nothing has arrived at LK11 7GJ. Nobody has contacted me. Thanks.",delivery,normal
+C1335,"To whom it may concern, Order LH-702497 has not been dispatched. The website said it was in stock.",order_status,normal
+C0252,"Good morning, The tracking number you sent for order LH-261706 does not exist on the courier site. Nobody has contacted me. Regards",order_status,normal
+C0623,"Hello team, The tracking number you sent for order LH-488163 does not exist on the courier site. My elderly father depends on it and has been without one for a week. Please get back to me.",order_status,urgent
+C0041,"To whom it may concern, I used a discount code and was still charged the full £189.50. The driver was polite last time, so this is no complaint about him. Please get back to me.",other,normal
+C1044,"One box of two was delivered. The email says the order is complete, which it is not. The missing item is the one we need tonight for our newborn. If this is not fixed I will want my money back, but I would prefer it sorted. Regards",order_status,urgent
+C0445,"Hi there, I ordered a microwave 3 days ago and it still says 'processing'. When will it ship? Nobody has contacted me. Regards",order_status,normal
+C0953,"Hello team, I ordered a office chair 9 days ago and it still says 'processing'. When will it ship? I look forward to hearing from you.",order_status,normal
+C1256,"Hello team, The set of pans was left outside the wrong flat at LK2 8AD. A neighbour found it two days later. The confirmation email is attached. By the way, my loyalty points did not show either, but that can wait. Thank you.",delivery,normal
+C1850,"Hi, Can I exchange a dishwasher bought as a gift? I have the gift receipt. I look forward to hearing from you.",returns_refunds,normal
+C0002,"Nobody came during my delivery window. No call, no text, nothing. I have photos if you need them. I paid extra for a timed slot. Please get back to me.",delivery,normal
+C1803,My card was charged £120.99 but the order was cancelled.,other,normal
+C0219,"Good morning, My coffee table was delivered with a cracked panel. It was clearly dropped. By the way, my loyalty points did not show either, but that can wait. Please call Owen Hughes on 07700 900983 or email owen.hughes16@example.com.",delivery,normal
+C0026,"Good morning, I would like to swap the mattress for a different colour. Is that possible? Can someone look into this?",returns_refunds,normal
+C0021,"Hello team, I would like to swap the set of curtains for a different colour. Is that possible? Can someone look into this?",returns_refunds,normal
+C0693,i would like to swap the microwave for a different colour. is that possible? regards,returns_refunds,normal
+C0696,"To whom it may concern, My order has not moved since I placed it. Is the bathroom mirror actually in stock? It is for a wedding on Saturday. If it will not arrive, tell me today so I can buy elsewhere. I have emailed twice already. Please call Elena Tanaka on 07700 900598 or email elena.tanaka50@example.com. Please get back to me.",order_status,urgent
+C0495,"Only half of order LH-262005 has arrived. The chest of drawers is missing. By the way, my loyalty points did not show either, but that can wait. Thank you.",order_status,normal
+C0700,I had 900 points and now the app shows zero. What happened? Thank you.,other,normal
+C1118,"To whom it may concern, Your driver did not show up for my delivery slot today. I waited the full four hours. I took unpaid leave to be here and I cannot do that again this week. Your chat bot was no help. Please get back to me.",delivery,urgent
+C1910,"To whom it may concern, I have been charged twice for order LH-900399. Two payments of £349.50 left my account. Regards",other,normal
+C0370,"My new electric oven makes a loud grinding noise and then cuts out. I am a long-standing customer. The driver was polite last time, so this is no complaint about him. Thank you.",product_fault,normal
+C0255,"Hi, What time does the Northgate store open on Sundays? You can reach me on 07700 900921. Please get back to me.",other,normal
+C1122,"To whom it may concern, I would like to swap the bed frame for a different colour. Is that possible? Can someone look into this?",returns_refunds,normal
+C1957,"One door is missing from the bookcase. The box was sealed, so it was packed wrong. Without the fixing kit it cannot be attached to the wall and it is not safe around my toddler. This is not the first time. I called yesterday and was on hold for 40 minutes. I look forward to hearing from you.",product_fault,urgent
+C0982,"Hello team, The tracking number you sent for order LH-520338 does not exist on the courier site.",order_status,normal
+C0794,"Good morning, Tracking has not updated since last week. Where is my rug? Nobody has contacted me. Please get back to me.",order_status,normal
+C0753,"Good morning, The mattress sags in the middle already. I have had it for 6 weeks. Your chat bot was no help. Thanks.",product_fault,normal
+C0670,"Hello, One leg of the TV stand is shorter than the others, so it rocks. A shelf fell out and the whole unit is tipping forward. It is not safe to leave. I have emailed twice already. By the way, my loyalty points did not show either, but that can wait. Thank you.",product_fault,urgent
+C1534,"Hi there, The refund of £249.00 has not reached my account. It has been 8 weeks. Thanks.",returns_refunds,normal
+C0689,My loyalty points from order LH-920651 have not been added. I look forward to hearing from you.,other,normal
+C0769,"Hello, The kettle was left outside the wrong flat at LK9 1FJ. A neighbour found it two days later. I ordered it on the website. If this is not fixed I will want my money back, but I would prefer it sorted. Can someone look into this?",delivery,normal
+C0144,"Hi, My duvet set was meant to arrive 3 days ago and it still has not turned up. I paid extra for a timed slot. My email is ingrid.costa76@example.com. Thank you.",delivery,normal
+C0742,"To whom it may concern, The rug is the wrong size. Can I exchange it for the larger one?",returns_refunds,normal
+C0962,"Hi there, The cutlery set is the wrong size. Can I exchange it for the larger one?",returns_refunds,normal
+C1280,"Good morning, How do I send back the tumble dryer? It is too big to take to a store. Order number LH-242241. The confirmation email is attached.",returns_refunds,normal
+C0326,"Hello, The fabric on my new office chair is coming apart at the seam after 7 weeks. Order number LH-769653. I called yesterday and was on hold for 40 minutes. Please call Mei Tanaka on 07700 900799 or email mei.tanaka99@example.com. Please get back to me.",product_fault,normal
+C1896,Your driver did not show up for my delivery slot today. I waited the full four hours. I paid extra for a timed slot. Thanks.,delivery,normal
+C1145,"Hi there, My parcel was left on the doorstep in the rain. Order LH-392827. The tracking page never worked either, but that is a side issue. My email is ingrid.sharma95@example.com.",delivery,normal
+C1399,"Hi there, The fabric on my new office chair is coming apart at the seam after 7 weeks. Can someone look into this?",product_fault,normal

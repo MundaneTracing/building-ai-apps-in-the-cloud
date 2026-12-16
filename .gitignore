@@ -1,0 +1,24 @@
+# Keys never go into the repo
+.env
+.env.*
+!.env.example
+class-settings*.txt
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+
+# Your own generated files
+outputs/
+
+# Your own resume and postings for Project 2 stay in your Codespace
+projects/2/my/
+
+# OS
+.DS_Store
+
+# Answers kept by ask(..., cache=True)
+.cache/
