@@ -17,14 +17,8 @@
         "python.envFile": "${workspaceFolder}/.vscode/unused.env",
         "workbench.editorAssociations": {
           "*.md": "vscode.markdown.preview.editor"
-        },
-        "workbench.secondarySideBar.defaultVisibility": "hidden"
+        }
       }
-    },
-    "codespaces": {
-      "openFiles": [
-        "README.md"
-      ]
     }
   }
 }

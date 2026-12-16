@@ -62,10 +62,20 @@ def _waiting_lines() -> list[str]:
     return lines
 
 
-def ask_for(needed: list[str], have: dict, read=input, say=print) -> dict:
+def _hidden(prompt: str) -> str:
+    """Read one line without showing it, so that a pasted key never appears on the screen."""
+    import getpass
+    return getpass.getpass(prompt)
+
+
+def ask_for(needed: list[str], have: dict, read=None, say=print) -> dict:
     """Ask for a paste, and keep reading until every needed setting has arrived or an empty line ends it."""
+    typed_here = read is None
+    if typed_here:
+        read = _hidden if sys.stdin.isatty() else input
     say("Paste the settings from your instructor, then press Enter.")
-    say("To paste: right-click and choose Paste, or press Ctrl+V (Cmd+V on a Mac).\n")
+    say("To paste: right-click and choose Paste, or press Ctrl+V (Cmd+V on a Mac).")
+    say("Nothing appears while you paste. That is deliberate: it keeps your key off the screen.\n")
     found: dict = {}
     while True:
         try:
@@ -82,7 +92,7 @@ def ask_for(needed: list[str], have: dict, read=input, say=print) -> dict:
             say("That line has no settings in it. A setting looks like NAME=value.")
         if missing:
             say("Still needed: " + ", ".join(missing) + ". Paste the rest, or press Enter to stop.")
-    if read is input:
+    if typed_here:
         for line in _waiting_lines():
             found.update(read_pairs(line))
     return found
@@ -102,7 +112,7 @@ def describe(values: dict) -> list[str]:
     return lines
 
 
-def run(needed: list[str], folder: Path, read=input, say=print) -> int:
+def run(needed: list[str], folder: Path, read=None, say=print) -> int:
     """The whole of `python -m bootcamp setup`. Returns 0 when something was saved."""
     found = ask_for(needed, saved(folder), read=read, say=say)
     if not found:
