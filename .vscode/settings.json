@@ -4,5 +4,9 @@
   "python.terminal.useEnvFile": true,
   "workbench.editorAssociations": {
     "*.md": "vscode.markdown.preview.editor"
+  },
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.egg-info": true
   }
 }

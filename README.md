@@ -92,5 +92,4 @@ Sessions 3, 5, 6, 7 and 8 each include one larger run, of twelve to fifty reques
 .devcontainer/    the Codespace definition
 bootcamp/         the shared helper: from bootcamp import ask
 sessions/01 … 05  one folder per session
-data/             the 2,000 invented complaints
 ```
