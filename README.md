@@ -11,8 +11,8 @@ You can run the course in your browser or on your own computer. Use the browser 
 1. **Open the project.**
    1. Sign in to [GitHub](https://github.com). A free account is enough.
    2. At the top right of this page, click **Fork**, then **Create fork**. That makes your own copy of the course.
-   3. On your copy, click the green **Code** button, then the **Codespaces** tab, then **Create codespace on main**.
-   4. Wait a few minutes while it installs everything. This happens once. If it asks whether you trust the authors of the files in this folder, click **Trust Folder & Continue**. You now have the whole course in a browser tab.
+   3. On your copy, click the green **Code** button. Find **Codespaces**, which may be under a tab named **Cloud**, and click **Create codespace on main**.
+   4. Wait about three minutes while it installs everything. This happens once. When it asks whether you trust the authors of the files in this folder, click **Trust Folder & Continue**. You now have the whole course in a browser tab.
 2. **Add your settings.** Click in the terminal at the bottom of the window, type this and press Enter:
 
    ```
@@ -20,14 +20,14 @@ You can run the course in your browser or on your own computer. Use the browser 
    ```
 
    It asks for your settings. Paste the line your instructor sent you and press Enter.
-3. **Start.** The check ends with `All good`. In the list of files on the left, open `sessions/01/lesson.ipynb` and run the first cell.
+3. **Start.** The check ends with `All good`. In the list of files on the left, open `sessions`, then `01`, then `lesson.ipynb`. Click the first gray code cell and press **Shift + Enter**. The first time, it asks you to select a kernel: choose **Python Environments**, then **Python 3.12**, the line that ends in `/usr/local/bin/python`. In later notebooks it offers **Python 3.12** straight away.
 
 To come back another day, go to [github.com/codespaces](https://github.com/codespaces) and open the same Codespace. Your work is still there.
 
 ### On your own computer
 
 1. **Install two programs.** [Python](https://www.python.org/downloads/) 3.10 or newer: on Windows, tick **Add python.exe to PATH** on the installer's first screen. And [Visual Studio Code](https://code.visualstudio.com): in its Extensions view, install **Python** and **Jupyter**.
-2. **Get the course.** On this page click the green **Code** button, then **Download ZIP**. Unzip it into a folder that does not sync to the cloud: your home folder is fine, and OneDrive, Google Drive and iCloud folders are not. In VS Code choose **File → Open Folder** and pick the unzipped folder.
+2. **Get the course.** On this page click the green **Code** button, then **Download ZIP**, which may be under a tab named **Local**. Unzip it into a folder that does not sync to the cloud: your home folder is fine, and OneDrive, Google Drive and iCloud folders are not. In VS Code choose **File → Open Folder** and pick the unzipped folder.
 3. **Install and check.** In VS Code choose **Terminal → New Terminal**, type the line for your system and press Enter:
 
    ```
@@ -54,7 +54,8 @@ Your settings are saved in a file named `.env` at the top of the course folder. 
 |---|---|
 | `Missing settings` | Run `python -m bootcamp setup` and paste the settings line again |
 | `Azure rejected the key (error 401)` | The line was cut short when it was copied. Copy the whole line and run `python -m bootcamp setup` again |
-| `No module named bootcamp`, on your own computer | The terminal is not using the course's environment. Run `python3 install.py` (Windows: `py install.py`) |
+| `No module named 'bootcamp'` in a notebook | The notebook is using the wrong Python. Click the kernel name at the top right of the notebook and choose **Python 3.12** (`/usr/local/bin/python`) in a Codespace, or **.venv** on your own computer |
+| `No module named bootcamp` in the terminal, on your own computer | The terminal is not using the course's environment. Run `python3 install.py` (Windows: `py install.py`) |
 | The Codespace says it has stopped | Click **Restart codespace**. Nothing is lost |
 
 ## The sessions

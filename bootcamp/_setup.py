@@ -7,7 +7,6 @@ top of the course folder. That file stays on your machine: it is never uploaded,
 """
 from __future__ import annotations
 
-import os
 import re
 import sys
 from pathlib import Path
@@ -113,10 +112,6 @@ def run(needed: list[str], folder: Path, read=input, say=print) -> int:
     say(f"\nSaved {len(found)} setting{'s' if len(found) != 1 else ''} in {file}")
     for line in describe(found):
         say(line)
-    shadowed = [name for name in found if os.environ.get(name, "").strip() not in ("", found[name])]
-    if shadowed:
-        say("\nNote: " + ", ".join(shadowed) + " is also set outside this file (as a Codespaces secret, for "
-            "example), and that value wins. Delete the secret, or stop and restart the Codespace after changing it.")
     still = [name for name in needed if name not in saved(folder)]
     if still:
         say("\nStill missing: " + ", ".join(still) + ". Run this again when you have them.")

@@ -1,0 +1,7 @@
+{
+  "jupyter.notebookFileRoot": "${fileDirname}",
+  "python.envFile": "${workspaceFolder}/.vscode/unused.env",
+  "workbench.editorAssociations": {
+    "*.md": "vscode.markdown.preview.editor"
+  }
+}

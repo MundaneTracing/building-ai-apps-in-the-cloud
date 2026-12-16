@@ -112,6 +112,15 @@ def check(ask: bool = True) -> int:
     print(f"Settings      all {len(bootcamp.REQUIRED)} found in: {source}")
     print(f"Endpoint      {urlsplit(bootcamp.base_url(found['AZURE_OPENAI_ENDPOINT'])).netloc}")
     print(f"Deployment    {found['AZURE_OPENAI_CHAT_DEPLOYMENT']}")
+    host = urlsplit(bootcamp.base_url(found["AZURE_OPENAI_ENDPOINT"])).hostname or ""
+    if not any(os.environ.get(name) for name in ("HTTPS_PROXY", "https_proxy")):
+        import socket
+        try:
+            socket.getaddrinfo(host, 443)
+        except OSError:
+            print(f"Test call     FAILED\n\nThere is no server named {host}. The endpoint in your settings is wrong,\n"
+                  "or it was cut short when it was copied. Run:  python -m bootcamp setup  and paste the whole line again.")
+            return 1
     try:
         answer = bootcamp.ask("Reply with the single word: ready")
     except RuntimeError as error:

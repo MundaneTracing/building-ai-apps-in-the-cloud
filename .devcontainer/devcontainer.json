@@ -10,7 +10,15 @@
       ],
       "settings": {
         "jupyter.notebookFileRoot": "${fileDirname}",
-        "python.defaultInterpreterPath": "/usr/local/bin/python"
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "jupyter.kernels.excludePythonEnvironments": [
+          "/usr/bin/python3"
+        ],
+        "python.envFile": "${workspaceFolder}/.vscode/unused.env",
+        "workbench.editorAssociations": {
+          "*.md": "vscode.markdown.preview.editor"
+        },
+        "workbench.secondarySideBar.defaultVisibility": "hidden"
       }
     },
     "codespaces": {

@@ -86,13 +86,15 @@ def find_env_file(start: str | Path | None = None) -> Path | None:
 
 
 def settings() -> dict:
-    """Connection settings: the .env file that `python -m bootcamp setup` writes, then Codespaces secrets on top."""
-    values: dict = {}
+    """Connection settings: Codespaces secrets, if you have any, then the .env file that
+    `python -m bootcamp setup` writes on top. The file wins because it is the newer of the two: an editor
+    may copy the file's values into a running terminal or notebook, and those copies go stale when you
+    run setup again."""
+    values: dict = {name: value for name, value in os.environ.items() if name.startswith("AZURE_")}
     env_file = find_env_file()
     if env_file:
         from dotenv import dotenv_values
-        values.update(dotenv_values(env_file))
-    values.update({name: value for name, value in os.environ.items() if name.startswith("AZURE_")})
+        values.update({name: value for name, value in dotenv_values(env_file).items() if value})
     # Pasted values often carry a stray space, line break or pair of quotes.
     values = {name: value.strip().strip("\"'") for name, value in values.items() if value and value.strip()}
     missing = [name for name in REQUIRED if not values.get(name)]
@@ -217,6 +219,8 @@ def _wait_for_limit(error: Exception, attempt: int, what: str = "The model is at
     pause = min(pause, 65)
     if _is_rate_limit(error) and pause >= 5:          # a wait of a few seconds is not worth a message
         print(f"{what}. Waiting {pause:.0f} seconds, then trying again.")
+    elif not _is_rate_limit(error) and pause >= 4:
+        print(f"No answer from Azure yet. Trying again in {pause:.0f} seconds.")
     time.sleep(pause)
 
 
