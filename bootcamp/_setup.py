@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 from urllib.parse import urlsplit
 
-PAIR = re.compile(r"(#\s*)?\b(AZURE_[A-Z0-9_]+)\s*=\s*[\"']?([^\s\"';,]+)")
+PAIR = re.compile(r"(#\s*)?\b(AZURE_[A-Z0-9_]+)\s*=\s*[\"'`]?([^\s\"'`;,]+)")
 EXAMPLES = ("your-", "yourname", "the-search")          # the made-up values in .env.example
 FIRST_LINE = "# Settings for Building AI Applications in the Cloud. This file stays on your machine."
 
