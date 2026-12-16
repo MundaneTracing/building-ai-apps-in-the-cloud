@@ -15,9 +15,11 @@
           "/usr/bin/python3"
         ],
         "python.envFile": "${workspaceFolder}/.vscode/unused.env",
+        "python.terminal.useEnvFile": true,
         "workbench.editorAssociations": {
           "*.md": "vscode.markdown.preview.editor"
-        }
+        },
+        "workbench.secondarySideBar.defaultVisibility": "hidden"
       }
     }
   }
